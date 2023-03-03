@@ -1,33 +1,40 @@
-# Proyecto del Segundo Cuatrimestre Fundamentos de Programación (Curso  \<XX\>/\<YY\>)
-Autor/a: \<nombre del autor\>   uvus:\<uvus del autor\>
+# Proyecto del Segundo Cuatrimestre Fundamentos de Programación (Curso 2022/23)
+Autor/a: Angel Amo Sanchez   uvus:YTR7670
 
-Aquí debes añadir la descripción del dataset y un enunciado del dominio del proyecto.
+En este proyecto se podrá encontrar información sobre una amplia variedad de cursos impartidos de forma online por distintas plataformas educativas. Además, se realizará lectura y trata de esta información con un objetivo informativo y estadístico.
 
 
 ## Estructura de las carpetas del proyecto
 
-* **/src**: Contiene los diferentes archivos que forman parte del proyecto. Debe estar estructurado en los siguentes paquetes
-  * **fp.\<dominio\>**: Paquete que contiene los tipos del proyecto.
-  * **fp.\<dominio\>.test**: Paquete que contiene las clases de test del proyecto.
-  * **fp.common**: Paquete que contiene los tipos auxiliares del proyecto
-  * **fp.utiles**:  Paquete que contiene las clases de utilidad. 
-* **/data**: Contiene el dataset o datasets del proyecto
-    * **\<dataset1.csv\>**: Añade una descripción genérica del dataset.
-    * **\<dataset2.csv\>**: Añade una descripción del resto de datasets que puedas tener.
+* **/src**: Contiene los diferentes archivos que forman parte del proyecto.
+    * **fp.institucion**: Paquete que contiene los tipos del proyecto.
+    * **fp.institucion.test**: Paquete que contiene las clases de test del proyecto.
+    * **fp.common**: Paquete que contiene los tipos auxiliares del proyecto.
+    * **fp.utiles**:  Paquete que contiene las clases de utilidad. 
+
+* **/data**: Contiene el dataset del proyecto
+    * **courses.csv**: Archivo csv en el que se almacenan todos los cursos educativos disponibles.
+* **/doc**: Contiene documentos adicionales que forman parte del proyecto.
     
 ## Estructura del *dataset*
 
-Aquí debes describir la estructura del dataset explicando qué representan los datos que contiene y la descripción de cada una de las columnas. Incluye también la URL del dataset original.
+El dataset original "Online Courses from Harvard and MIT" se puede obtener de la URL [https://www.kaggle.com/datasets/edx/course-study]. Originalmente tiene 23 columnas y cada fila contiene datos sobre distintos cursos online impartidos por las plataformas de Harvard y MIT. A continuación se describen las 8 columnas tomadas del dataset original para este proyecto:
 
-El dataset está compuesto por \<N\> columnas, con la siguiente descripción:
+* **institucion**: de tipo Enumerate, almacena las instituciones que imparten los cursos. Puede tomar los valores: MITx y HarvardX.
+* **fechaComienzo**: de tipo LocalDate, indica la fecha en la que comienza el curso.
+* **titulo**: de tipo String, indica el nombre/título del curso.
+* **instructores**: de tipo List<String, lista que contiene los profesores y/o instructores de cada curso.
+* **certificadoPago**: de tipo Boolean, representa si el curso en cuestión es de pago (1, true) o no (0, false).
+* **participantes**: de tipo Integer, muestra el número de personas que se encuentran tomando el curso.
+* **duracionMedia**: de tipo Double, representa la media de horas que los alumnos han necesitado para realizar el curso.
+* **porcGenero**: de tipo Genero, función derivada que muestra el procentaje de hombres y de mujeres que han tomado el curso.
 
-* **\<columna 1>**: de tipo \<tipo\>, representa....
-* **\<columna 2>**: de tipo \<tipo\>, representa....
-....
+
 
 ## Tipos implementados
 
-Describe aquí los tipos que usas en tu proyecto.
+Los tipos que se han implementado en el proyecto son los siguientes:
+
 
 ### Tipo Base
 Descripción breve del tipo base.
@@ -37,19 +44,20 @@ Descripción breve del tipo base.
 - _propiedad1_, de tipo \<Tipo1\>, consultable. 
 - _propiedad2_, de tipo \<Tipo2\>, consultable y modificable. 
 - ...
-- 
+
+
 **Constructores**: 
 
-- C1: Descripción del constructor 1.
-- C2: Descripción del constructor 2.
-- ...
+- C1: Tiene un parámetro por cada propiedad básica del tipo.
+- C2: Crea un objeto de tipo "CursoImpl" a partir de los siguientes parámetros: "Empresa institucion, String titulo, Boolean certificadoPago, Double duracionMedia, Genero porcGenero". Poniendo los participantes a 0, la lista de instructores vacía y la fecha de comienzo vacía.
+
 
 **Restricciones**:
  
 - R1: Descripción de la restricción 1.
 - R2: Descripción de la restricción 2.
 - ...
-- 
+
 **Criterio de igualdad**: Describir el criterio de igualdad
 
 **Criterio de ordenación**: Describir el criterio de ordenación (si lo hay).
