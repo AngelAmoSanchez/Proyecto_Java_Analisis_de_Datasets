@@ -123,14 +123,14 @@ public class CursoImpl implements Curso {
 
 	// Propiedades derivadas
 	/**
-	 * @return Cantidad de instructores por curso
+	 * @return Cantidad de instructores por curso.
 	 */
 	public Integer getNumInstructores() {
 		return instructores.size();
 	}
 
 	/**
-	 * @return Cantidad de alumnos
+	 * @return Cantidad de alumnos.
 	 */
 	public Long getAlumnos() {
 		Double a0 = (participantes * porcGenero.porcentajeHombres()) / 100;
@@ -138,7 +138,7 @@ public class CursoImpl implements Curso {
 	}
 
 	/**
-	 * @return Cantidad de alumnas
+	 * @return Cantidad de alumnas.
 	 */
 	public Long getAlumnas() {
 		Double a1 = (participantes * porcGenero.porcentajeMujeres()) / 100;

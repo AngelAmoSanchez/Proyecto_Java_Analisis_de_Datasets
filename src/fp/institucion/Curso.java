@@ -35,5 +35,4 @@ public interface Curso extends Comparable<Curso>{
 	public Long getAlumnos();
 	public Long getAlumnas();
 	
-	
 }

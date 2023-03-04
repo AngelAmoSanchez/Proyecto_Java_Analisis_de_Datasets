@@ -99,7 +99,7 @@ Clase contenedora de los objetos de tipo Clase.
 **Restricciones**:
  
 - R1: Descripción de la restricción 1.
-- R2: Descripción de la restricción 2.
+- R2: Descripción de la restricción 2. 
 - ...
 
 **Criterio de igualdad**: Dos cursos son iguales si todas sus propiedades lo son.
