@@ -38,8 +38,9 @@ public class CursoImpl implements Curso {
 
 	public CursoImpl(Empresa institucion, String titulo, Boolean certificadoPago, Double duracionMedia,
 			Genero porcGenero) {
-		// Restriccion con Checkers 
+		// Restricciones con Checkers 
 		Checkers.check("La duracion media debe ser mayor o igual que 0", duracionMedia >=0);
+		Checkers.check("El nombre del curso no puede ser una cadena vacia", !titulo.equals(""));
 		this.institucion = institucion;
 		this.fechaComienzo = null;
 		this.titulo = titulo;
@@ -175,7 +176,7 @@ public class CursoImpl implements Curso {
 
 	
 	/** Orden natural.
-	 * Las partidas se ordenan por fecha y número de participantes
+	 * Los cursos se ordenan por fecha de comienzo y por número de participantes.
 	 */
 	public int compareTo(Curso c) {
 		int f;
