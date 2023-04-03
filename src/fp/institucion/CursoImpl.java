@@ -79,7 +79,7 @@ public class CursoImpl implements Curso {
 	}
 
 	public List<String> getInstructores() {
-		return instructores;
+		return new ArrayList<String>(instructores);
 	}
 
 	public void setInstructores(List<String> instructores) {

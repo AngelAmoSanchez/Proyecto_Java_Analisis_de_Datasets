@@ -12,6 +12,7 @@ import fp.institucion.Empresa;
 public class CursoTest {
 
 	public static void main(String[] args) {
+		//	Entrega 1
 		Curso c0= null;
 		Curso c1= null;
 		Curso c2= null;
@@ -33,12 +34,12 @@ public class CursoTest {
 			i3.add("Michael Cima");
 
 			
-			 c0= new CursoImpl(Empresa.MITx, LocalDate.of(2012,5,9), "Circuits and Electronics", i0, true, 36105, 418.94, new Genero(8.28,11.72)); 
-			 c1= new CursoImpl(Empresa.MITx, LocalDate.of(2012,5,26), "Introduction to Computer Science and Programming", i1, true, 62709, 884.04, new Genero(83.5,16.5));
-			 c2= new CursoImpl(Empresa.MITx, LocalDate.of(2012,5,9), "Circuits and Electronics", i2, true, 36105, 418.94, new Genero(8.28,11.72));
-			 c3= new CursoImpl(Empresa.HarvardX, LocalDate.of(2012,9,10), "Introduction to Solid State Chemistry", i3, true, 16663, 227.55, new Genero(70.32,29.68));
+			 c0= new CursoImpl(Empresa.MITX, LocalDate.of(2012,5,9), "Circuits and Electronics", i0, true, 36105, 418.94, new Genero(8.28,11.72)); 
+			 c1= new CursoImpl(Empresa.MITX, LocalDate.of(2012,5,26), "Introduction to Computer Science and Programming", i1, true, 62709, 884.04, new Genero(83.5,16.5));
+			 c2= new CursoImpl(Empresa.MITX, LocalDate.of(2012,5,9), "Circuits and Electronics", i2, true, 36105, 418.94, new Genero(8.28,11.72));
+			 c3= new CursoImpl(Empresa.HARVARDX, LocalDate.of(2012,9,10), "Introduction to Solid State Chemistry", i3, true, 16663, 227.55, new Genero(70.32,29.68));
 			 // Para un error ==> c4 (Primera linea impresa)
-			 c4= new CursoImpl(Empresa.MITx, LocalDate.of(2015,9,1), "Introduction to Solid State Chemistry", i3, true, 166463, -27.55, new Genero(90.32,9.68));
+			 c4= new CursoImpl(Empresa.MITX, LocalDate.of(2015,9,1), "Introduction to Solid State Chemistry", i3, true, 166463, -27.55, new Genero(90.32,9.68));
 
 			 System.out.println(c4);
 			 
@@ -82,8 +83,17 @@ public class CursoTest {
 		System.out.println("La cantidad de alumnas en c3 es: " + c3.getAlumnas());
 		System.out.println("La cantidad de alumnos en c3 es: " + c3.getAlumnos());
 		System.out.println("La suma de alumnos y alumnas es la misma cantidad de participantes totales: " + (c3.getAlumnas() + c3.getAlumnos() == c3.getParticipantes()));
-		
+		probarConstructor();
 		
 	}
 
+	private static void probarConstructor(){
+		List<String> i0 = new ArrayList<String>();
+		i0.add("Khurram Afridi");
+		CursoImpl c0= new CursoImpl(Empresa.MITX, LocalDate.of(2012,5,9), "Circuits and Electronics", i0, true, 36105, 418.94, new Genero(8.28,11.72)); 
+		System.out.println(c0);
+	}
+	
+		
+	
 }
