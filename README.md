@@ -74,39 +74,36 @@ Representa un curso online concreto.
 - Empresa, enumerado. Puede tomar los valores MITx, HarvardX.
 - Genero, funcion auxiliar. Muestra el porcenta de hombres y de mujeres de un curso, de forma (PorcHombres, PorcMujeres). 
 
-### Factoría - FactoriaClases
+### Factoría - FactoriaCursos
 Clase de factoría para construir objetos de tipo Curso.
 
-- _Curso leerClases(String courses)_ : Crea un objeto de tipo Curso a partir de la información recogida en el archivo csv, cuya ruta se da como parámetro.
-- _Genero parseaGenero(String s)_ : Interpreta los datos que entran por el fichero csv y hace que se muestren de la forma deseada.
+- _Curso leerCursos(String courses)_ : Crea un objeto de tipo Curso a partir de la información recogida en el archivo csv, cuya ruta se da como parámetro.
+- _CursoImpl parsearCurso(String linea)_ : Divide todo el texto en partes (o trozos) para luego poder leer cada parte de la forma deseada.
+- _Genero parseaLista(String s)_ : Interpreta los datos en forma de lista que entran por el fichero csv y hace que se muestren individualmente.
 - _Boolean parseaBool(String cadena)_ : Interpreta los datos (0 y 1) que entran por el fichero csv y hace que se muestren de forma booleana (false y true respectivamente).
 
 ### Tipo Contenedor
-Clase contenedora de los objetos de tipo Clase.
+Clase contenedora de los objetos de tipo Curso.
 
 **Propiedades**:
 
-- _propiedad1_, de tipo \<Tipo1\>, consultable. 
-- _propiedad2_, de tipo \<Tipo2\>, consultable y modificable. 
-- ...
+- _cursos_ , de tipo  _List<CursoImpl>_ , consultable. Lista de cursos online. 
+- _NumCursos_ , de tipo  _Integer_ , consultable. Muestra la cantidad de cursos. 
 
 **Constructores**: 
 
-- C1: Descripción del constructor 1.
-- C2: Descripción del constructor 2.
-- ...
-
-**Restricciones**:
- 
-- R1: Descripción de la restricción 1.
-- R2: Descripción de la restricción 2. 
-- ...
+- C1: Constructor con todas las propiedades básicas (excepto la colección), que crea un objeto de tipo Cursos sin ningún curso en la colección.
+- C2: Constructor con un parámetro de tipo Collection<CursoImpl>. Crea un objeto de tipo Cursos con los cursos incluidos en la colección dada como parámetro.
 
 **Criterio de igualdad**: Dos cursos son iguales si todas sus propiedades lo son.
 
-**Criterio de ordenación**: Describir el criterio de ordenación (si lo hay).
-
 **Otras operaciones**:
  
--	_método 1_: Descripción del método 1.
-- ...
+- _void anadirCurso(CursoImpl c)_ : Añade un curso al objeto.
+- _void anadirColecCurso(List<CursoImpl> l)_ : Añade un curso al objeto.
+- _void eliminaCurso(CursoImpl c)_ : Elimina un curso del objeto.
+- _Boolean existeCursoPython(String palabra, Integer partic)_ : Muestra true si existe un curso con las caracteristicas o false si no existe.
+- _Integer sumaTotalParticipantes()_ : Tipo suma que calcula la cantidad total de participantes en todos los cursos.
+- _Set<CursoImpl> getCursosPagoMujeres()_ : Selección filtrada por cursos con certificado y con más participantes mujeres que hombres.
+- _Map<Integer, List<CursoImpl>> getCursosPorAnyo()_ : Devuelve un Map en el que las claves son el año en el que empezó el curso y los valores son una colección de tipo lista con los cursos de cada año.
+- _Map<String, Long> getNumeroCursosInstructores()_ : Mapa acumulador que relaciona cada instructor con la cantidad de cursos que imparte.

@@ -29,8 +29,8 @@ public class Cursos {
 	/**
 	 * @return Cantidad de cursos totales.
 	 */
-	public void getNumCursos() {
-		cursos.size();
+	public Integer getNumCursos() {
+		return cursos.size();
 	}
 	
 	/**
@@ -79,12 +79,12 @@ public class Cursos {
 	//TRATAMIENTOS SECUENCIALES	
 	
 	/*1) public Boolean existeCursoPython:
-	     Tipo Existe. ¿Existe algún curso que trate sobre Python? */
+	     Tipo Existe. */
 	
-	public Boolean existeCursoPython() {
+	public Boolean existeCursoPython(String palabra, Integer partic) {
 		Boolean res = false;
 		for(CursoImpl c:cursos) {
-			if(c.getTitulo().contains("Python")) {
+			if(c.getTitulo().contains(palabra) && c.getParticipantes() > partic) {
 				res =true;
 				break;
 			}

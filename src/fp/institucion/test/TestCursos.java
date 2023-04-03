@@ -14,9 +14,11 @@ public class TestCursos {
 		
 		Cursos cursos = FactoriaCursos.leerCursos("data/courses.csv");
 
+		System.out.println("Hay " + cursos.getNumCursos() + " cursos.");
+		
 		System.out.println("\ntestExisteCursoPython");
 		System.out.println("================================");
-		System.out.println("¿Existe un curso sobre Python?: " + cursos.existeCursoPython());
+		System.out.println("¿Existe un curso sobre Python con más de 50k participantes?: " + cursos.existeCursoPython("Python", 50000));
 
 		System.out.println("\ntestSumaTotalParticipantes");
 		System.out.println("=======================================");
@@ -30,7 +32,6 @@ public class TestCursos {
 		System.out.println("===========================");
 		System.out.println("Los cursos creados en cada año fueron:");
 		imprimirMapas(cursos.getCursosPorAnyo());
-
 		
 		System.out.println("\ntestGetNumeroCursosInstructores");
 		System.out.println("==========================");
