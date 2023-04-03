@@ -107,3 +107,5 @@ Clase contenedora de los objetos de tipo Curso.
 - _Set<CursoImpl> getCursosPagoMujeres()_ : Selección filtrada por cursos con certificado y con más participantes mujeres que hombres.
 - _Map<Integer, List<CursoImpl>> getCursosPorAnyo()_ : Devuelve un Map en el que las claves son el año en el que empezó el curso y los valores son una colección de tipo lista con los cursos de cada año.
 - _Map<String, Long> getNumeroCursosInstructores()_ : Mapa acumulador que relaciona cada instructor con la cantidad de cursos que imparte.
+
+
