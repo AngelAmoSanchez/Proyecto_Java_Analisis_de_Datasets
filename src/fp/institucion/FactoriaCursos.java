@@ -51,7 +51,7 @@ public class FactoriaCursos {
 	private static List<String> parseaLista(String s) {
 		String[] f =s.split(",");
 		List<String> res = new ArrayList<>();
-		for (int i = 0; i<f.length -1;i++) {
+		for (int i = 0; i<=f.length -1;i++) {
 			res.add(f[i].trim());
 		}
 		return res;
