@@ -38,7 +38,7 @@ public class TestCursos {
 		System.out.println("==========================");
 		System.out.println("Cada instructor ha realizado la siguiente cantidad de cursos:");
 		imprimirMapas2(cursos.getNumeroCursosInstructores());
-		
+
 		
 	}
 		public static void imprimirMapas2(Map<String, Long> map) {
