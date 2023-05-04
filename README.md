@@ -108,4 +108,15 @@ Clase contenedora de los objetos de tipo Curso.
 - _Map<Integer, List<CursoImpl>> getCursosPorAnyo()_ : Devuelve un Map en el que las claves son el año en el que empezó el curso y los valores son una colección de tipo lista con los cursos de cada año.
 - _Map<String, Long> getNumeroCursosInstructores()_ : Mapa acumulador que relaciona cada instructor con la cantidad de cursos que imparte.
 
+*Tercera Entrega*
+- _Boolean existeCursoPythonStream()_ : Tipo existe por Stream. 
+- _Integer sumaTotalParticipantesStream()_ : Tipo suma para calcular la cantidad total de participantes en todos los cursos por Stream.
+- _Set<CursoImpl> getCursosPagoMujeresStream()_ : Selección filtrada por cursos con certificado y con más participantes mujeres que hombres por Stream.
+- _CursoImpl getCursoMasLargo()_ : Curso filtrado por Stream con la duración más larga.
+- _List<CursoImpl> getCursosGratisOrdenados()_ : Selección filtrada por cursos gratuitos y ordenada según la fecha de comienzo por Stream.
+- _Map<Integer, List<CursoImpl>> getCursosPorAnyoStream()_ : Devuelve un Map en el que las claves son el año en el que empezó el curso y los valores son una colección de tipo lista con los cursos de cada año.
+- _Map<Empresa, Set<Integer>> getNumInstructoresPorInstitucion()_ : Devuelve un Map que asocia a cada institucion un conjunto con la cantidad de instructores en los cursos impartidos.
+- _Map<Boolean, CursoImpl> getCursoMasLargoPago()_ : Devuelve un Map que asocia el valor true o false si el curso es de pago o no, con el curso más largo de cada tipo.
+- _SortedMap<Integer, List<CursoImpl>> getNumInstructoresMayoriaFemenina()_ : Devuelve un SortedMap que tiene como clave el número de instructores de cada clase y de valor los n cursos ordenados por el porcentaje más alto de alumnas.
+- _LocalDate getFechaMasComunHarvard()_ : Devuelve, a partir de un Map, la fecha del curso más común de toda la plataforma Harvard.
 

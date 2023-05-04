@@ -16,7 +16,7 @@ public class TestCursosStream {
 		System.out.println("\n---------------- ENTREGA 3 ----------------"); 
 
 		Cursos cursos = FactoriaCursos.leerCursos("data/courses.csv");
-		
+
 		System.out.println("\n-------- Bloque I --------"); 
 
 		System.out.println("\ntestExisteCursoPythonStream");
@@ -63,7 +63,11 @@ public class TestCursosStream {
 		System.out.println("======================================");		
 		testGetNumInstructoresMayoriaFemenina(cursos, 2);
 		
-		
+
+		System.out.println("\ntestGetFechaMasComunHarvard");
+		System.out.println("======================================");	
+		testGetFechaMasComunHarvard(cursos);
+	
 	}
 	
 	// Bloque I.
@@ -95,7 +99,6 @@ public class TestCursosStream {
 			Map<Integer, List<CursoImpl>> mapa = cursos.getCursosPorAnyo();
 			System.out.println("Los cursos creados en cada año fueron: ");
 			mapa.entrySet().stream().forEach(m->System.out.println(m.getKey() + "-->" + m.getValue()));
-
 		}
 		
 		public static void testGetNumInstructoresPorInstitucion(Cursos cursos) {
@@ -116,6 +119,7 @@ public class TestCursosStream {
 			mapa4.entrySet().stream().forEach(m->System.out.println(m.getKey() + "-->" + m.getValue()));
 		}
 		
-		// Hacer el test de la funcion 10
-		
+		public static void testGetFechaMasComunHarvard(Cursos cursos) {
+			System.out.println("La fecha de comienzo mas común de la plataforma Harvard es: " + cursos.getFechaMasComunHarvard());
+		}
 }

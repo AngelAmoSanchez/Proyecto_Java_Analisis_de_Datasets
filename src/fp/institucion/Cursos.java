@@ -1,5 +1,6 @@
 package fp.institucion;
 
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
@@ -273,11 +274,15 @@ public class Cursos {
 	}
 	
 
-   /*10) public S
-    	 Devuelve 
+   /*10) public LocalDate getFechaMasComunHarvard:
+    	 Devuelve la fecha del curso más común de la plataforma Harvard.
 	     Un método que calcule un Map y devuelva la clave con el valor asociado (mayor o menor) de todo el Map. */
 
-	
+	public LocalDate getFechaMasComunHarvard() {
+		Map<LocalDate, Long> mapa= cursos.stream().filter(c -> c.getInstitucion().equals(Empresa.HARVARDX))
+				.collect(Collectors.groupingBy(CursoImpl::getFechaComienzo, Collectors.counting()));
+		return mapa.entrySet().stream().max(Comparator.comparing(entry -> entry.getValue())).get().getKey();
+	}
 	
 	
 	
